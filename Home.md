@@ -12,6 +12,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — QML UI (`BarWidget.qml`, `Panel.qml`, `Overlay.qml`), Rust backend modules (`rust/src/`), and Mermaid diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Fullscreen keyboard shortcuts, Omarchy IPC commands, importing weekly word lists, Argon2id parent PIN, and local storage
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Testing offline phonics/SRS engines in Rust, abstracting local TTS backends, and QML overlay ergonomics
+
 ## What Was Explored Here
 
 - Combining a Rust SM-2-style spaced-repetition scheduler (`srs.rs`) with mistake-pattern diagnostics (`ie/ei` swaps, missing silent `e`, double letters, digraphs, vowel teams, transpositions)
